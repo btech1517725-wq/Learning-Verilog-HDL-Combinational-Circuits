@@ -50,8 +50,6 @@ This project focuses on understanding and implementing basic combinational circu
 - Decoder
 - Comparator
 
-*Note: The circuit list should be updated according to the actual implementations available in this repository.*
-
 ## ⚙️ Working Methodology
 
 The general workflow followed in this project is:
@@ -93,7 +91,7 @@ I plan to extend this learning project towards:
 Raunak 
 
 Electronics and Communication Engineering (ECE)  
-Birla Institute of Technology, Patna Campus
+Birla Institute of Technology,Mesra
 
 **Area of Interest:** VLSI Design, Semiconductor Technology, RTL Design and Physical Design.
 
